@@ -1,26 +1,13 @@
 {
   "name": "coming-soon",
-<<<<<<< HEAD
   "private": true,
-=======
   "homepage": "https://akshay-varma-22.github.io/aa-coming-soon/",
->>>>>>> 9c0bee4a49ee0cefaf73b394e7a926ca915efc8d
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-<<<<<<< HEAD
-    "preview": "vite preview"
-  },
-  "dependencies": {
-    "framer-motion": "^12.23.24",
-    "gsap": "^3.13.0",
-    "react": "^19.1.1",
-    "react-dom": "^19.1.1",
-    "react-router-dom": "^7.18.1",
-=======
     "preview": "vite preview",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
@@ -31,7 +18,7 @@
     "gsap": "^3.13.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
->>>>>>> 9c0bee4a49ee0cefaf73b394e7a926ca915efc8d
+    "react-router-dom": "^7.18.1",
     "styled-components": "^6.1.19"
   },
   "devDependencies": {
